@@ -1,0 +1,10 @@
+# Configuración del Simulador - Proyecto 1 SO
+# Sun Oct 26 04:15:03 VET 2025
+duracion_ciclo:1199
+max_id:4
+
+# TODOS los procesos del sistema (incluye terminados)
+proceso:id:1,nombre:A,instrucciones:50,cpu_bound:true,estado:LISTO,pc:48,inst_ejecutadas:48
+proceso:id:2,nombre:B,instrucciones:50,cpu_bound:true,estado:EJECUCION,pc:11,inst_ejecutadas:11
+proceso:id:3,nombre:C,instrucciones:50,cpu_bound:false,estado:SUSPENDIDO,pc:4,inst_ejecutadas:4,ciclos_excepcion:5,duracion_excepcion:5,instrucciones_io:10,inst_io_ejecutadas:0
+proceso:id:4,nombre:D,instrucciones:50,cpu_bound:false,estado:SUSPENDIDO,pc:0,inst_ejecutadas:0,ciclos_excepcion:7,duracion_excepcion:5,instrucciones_io:30,inst_io_ejecutadas:0

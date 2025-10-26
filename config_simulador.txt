@@ -1,0 +1,2 @@
+# Configuración de duración del ciclo
+duracion_ciclo:1199
